@@ -64,10 +64,10 @@ Build the following sections in order, all on one scrollable page.
 Full-viewport opening section.
 
 - **Name:** Colin Bitz
-- **Tagline:** `Software Engineer · UVA Computer Science · Builder of things that matter`
+- **Tagline:** `Software Engineer · Data & Analytics · UVA Computer Science`
 - Subtle animated background (e.g. slow gradient shift, or CSS noise texture)
 - A short one-liner bio beneath the tagline:
-  > "I build reliable software at Northrop Grumman, swim competitively, and enjoy creating things — from code to hardware projects."
+  > "I build software and data systems at Northrop Grumman, compete as a D1 swimmer, and care about work that's actually useful."
 - CTA buttons: `View My Work` (scrolls to Projects) and `Get In Touch` (scrolls to Contact)
 - Smooth scroll indicator arrow at bottom
 
@@ -79,10 +79,10 @@ A personal, narrative section — not a bullet list.
 
 Write a 2–3 paragraph narrative in first person that covers:
 
-- Background: Computer Science + Data Science at UVA (graduated May 2025, GPA 3.6)
-- Current role: Software Engineer at Northrop Grumman in Charlottesville, VA
-- Personal identity: NCAA D1 Swimmer at UVA (team captain), someone who takes the same work ethic from the pool to his engineering work
-- What drives him: building reliable, meaningful software; working in mission-critical environments; enjoying the intersection of hardware and software
+- Background: B.A. Computer Science with a minor in Data Science at UVA (graduated May 2025, GPA 3.5)
+- Current role: Software Engineer at Northrop Grumman in Charlottesville, VA — working on mission-critical systems with a focus on data pipelines, analytics, and cross-platform software
+- Personal identity: NCAA D1 Swimmer at UVA (team representative), someone who brings the same discipline and focus from the pool to his technical work
+- What drives him: building reliable, data-driven software; working at the intersection of computer science and analytics; interest in finance and data systems
 
 Include a small aside or callout box for **fun facts / personal details** (hobbies placeholder — Colin should fill in 3–4 personal interests beyond swimming and coding, e.g. hiking, woodworking, music, cooking, etc.)
 
@@ -118,40 +118,58 @@ Card grid layout (2 columns on desktop, 1 on mobile). Each card has: project nam
 
 #### Projects:
 
-**Pool Safety Monitoring System** *(Jan 2026 – Mar 2026)*
-- Real-time person detection for pool safety using computer vision
-- Edge computing on Raspberry Pi; sends SMS alerts and feeds a live web dashboard
-- Tech: Python, OpenCV, YOLOv5, Raspberry Pi, FastAPI, Twilio
-- GitHub: `https://github.com/colinb2025` (link to actual repo when available)
-
-> **Note for Colin:** Add 2–3 more projects here. If you have school projects, hackathon work, or other side projects, drop them into this section in the same format.
+> **Note for Colin:** Projects to be added — you mentioned you'll provide these shortly. Use the format below for each:
+>
+> **Project Name** *(Month Year – Month Year)*
+> - What it does (1–2 sentences, plain language)
+> - Any interesting technical decisions or outcomes
+> - Tech: list of languages/tools/frameworks
+> - GitHub: link (or placeholder)
 
 ---
 
 ### 5. Education
 
-Clean card or banner for UVA.
+Two cards stacked — UVA first, then McDonogh below.
 
-**University of Virginia** — B.S. Computer Science & Data Science  
-*August 2021 – May 2025 | Charlottesville, VA*  
-GPA: 3.6
+**University of Virginia** — B.A. Computer Science, Minor in Data Science
+*August 2021 – May 2025 | Charlottesville, VA*
+GPA: 3.5 | 4x Scholastic All-American | 8x Dean's List
 
-Optional: add a few relevant coursework highlights or club involvement if desired.
+Relevant Coursework: Data Structures & Algorithms, Discrete Math & Theory, Computer Architecture, Software Engineering, Software Testing, Cybersecurity
+
+---
+
+**McDonogh School** — High School Diploma
+*2007 – 2021 | Baltimore, MD*
+4x Scholastic All-American | 8x Dean's List
+
+Relevant Coursework: AP Statistics, AP Physics, AP Calculus
 
 ---
 
 ### 6. Leadership
 
-Separate section to spotlight the D1 athlete angle — this is a differentiator.
-
-**NCAA Division I Student-Athlete — Swimming & Diving**  
+**NCAA Division I Student-Athlete — Swimming & Diving**
 *University of Virginia | 2021 – 2025*
 
-- Team captain: represented the University and Athletic Department
-- Recognized for leadership, work ethic, and dedication to team success
-- Managed 20+ hours/week of training while maintaining academic excellence
+- Team Representative: served as the team's liaison to the Athletic Department and University
+- Recognized for work ethic, commitment, and consistency across 4 years of D1 competition
+- Managed 20+ hours/week of training while maintaining academic excellence and Dean's List status
 
-Write a short 2-sentence narrative framing what D1 athletics taught him about leadership, discipline, and performing under pressure.
+**Feature Lead — Northrop Grumman**
+*2025 – Present*
+
+- Serves as the primary technical point of contact and feature owner for a mission-critical software capability
+- Delivers live client demos and supports system validation in high-stakes environments (sea trials)
+
+**Team Captain — McDonogh School Swimming**
+*Two-time captain | Baltimore, MD*
+
+- Led the team as a two-time captain at the high school level
+- Balanced competitive athletic leadership with strong academic performance
+
+Write a short 2-sentence narrative framing what sustained athletic and professional leadership taught him about accountability, performing under pressure, and showing up consistently.
 
 ---
 
@@ -219,11 +237,10 @@ Hamburger menu on mobile.
 
 These need to be updated before launch:
 
+- [ ] Add projects (you mentioned you'll provide these shortly)
 - [ ] Add 3–4 hobbies/personal interests in the About section
-- [ ] Add 2–3 more projects to the Projects section
 - [ ] Add actual GitHub repo links for each project
 - [ ] Optionally add a professional headshot photo to the Hero or About section
-- [ ] Decide on and add any relevant coursework or clubs under Education
 - [ ] Choose light or dark theme (or implement a toggle)
 - [ ] Finalize the domain/deployment target
 
